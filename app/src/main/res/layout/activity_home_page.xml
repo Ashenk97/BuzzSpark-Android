@@ -4,35 +4,26 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".HomePage">
+    tools:context=".ui.home.HomePage">
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/btm_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
-
         app:itemBackground="@color/azur"
         app:menu="@menu/bottom_nav" />
 
     <FrameLayout
+        android:id="@+id/frame_layout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:id="@+id/frame_layout"
         android:layout_above="@+id/btm_nav">
 
-        <com.synnapps.carouselview.CarouselView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            app:pageColor="#00000000"
-            app:fillColor="#FFFFFFFF"
-            app:slideInterval="3000"
-            app:radius="6dp"
-            app:strokeColor="#FF777777"
-            app:strokeWidth="1dp"
+        <androidx.viewpager2.widget.ViewPager2
             android:id="@+id/carouselView"
-            />
-
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
 
     </FrameLayout>
 </RelativeLayout>

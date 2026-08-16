@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/back2h"
-    tools:context=".ProfileDash">
+    tools:context=".ui.profile.ProfileDash">
 
     <TextView
         android:id="@+id/profile_dash_title"
